@@ -1,2 +1,2 @@
 Level 1
-[asdfs](Some-other-page)
+* [asdfs](Some-other-page)
